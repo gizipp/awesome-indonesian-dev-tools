@@ -17,6 +17,7 @@ A curated list of tools, libraries, and resources for Indonesian developers.
 ### NPWP (Nomor Pokok Wajib Pajak)
 
 - [nik-parser.rb](https://github.com/gizipp/nik-parser.rb) - Includes NPWP validation and parsing
+- [id-coretax-validator](https://github.com/jason11758/id-coretax-validator) - Zero-dependency MIT CLI and library for 16-digit NPWP, NIK, 22-digit NITKU, Excel E+15 corruption, and Coretax DJP XSD XML validation (companion to [BisnisOka Portal Code Dictionary](https://bisnisoka.com/referensi/kamus-kode-portal-indonesia))
 
 ### Phone Numbers
 
